@@ -1,5 +1,13 @@
-remote_theme: pages-themes/midnight@v0.2.0
+remote_theme: mmistakes/minimal-mistakes
 plugins:
   - jekyll-remote-theme
+  - jekyll-include-cache
+minimal_mistakes_skin: dark
 title: Samira's Multikills Analysis & Predicting Wins at 15 Minutes
-description: A DSC 80 project at UC San Diego
+description: A DSC 80 project at UC San Diego, using professional League of Legends match data from 2026.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: single
+      classes: wide

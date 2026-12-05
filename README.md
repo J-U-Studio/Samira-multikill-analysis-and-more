@@ -2,8 +2,6 @@
 
 by Joyce You
 
-*A DSC 80 project at UC San Diego, using professional League of Legends match data from 2026.*
-
 ---
 
 ## Introduction
