@@ -6,9 +6,13 @@ by Joyce You
 
 ## Introduction
 
-In this analysis, we investigate a dataset of roughly 10,000 professional League of Legends matches from 2026, collected by Oracle's Elixir. The dataset contains 119,316 rows. Each game has 12 rows: one for each of the 10 players, and one summary row for each of the two teams.
+Samira is a marksman champion designed to engage at close range and deal AOE damage to the enemy team in a short amount of time. In this data analysis project, our main question is: do Samira players achieve multikills of three or more (triple, quadra, or penta kills) more often than bot laners playing other champions? If so, this would suggest that the champion's intended design is reflected in actual professional gameplay. 
 
-Samira is a marksman champion designed to engage at close range and deal AOE damage to the enemy team in a short amount of time. Our main question is: do Samira players achieve multikills of three or more (triple, quadra, or penta kills) more often than bot laners playing other champions? If so, this would suggest that the champion's intended design is reflected in actual professional gameplay. Later, we also ask a second question that every League player has wondered mid-game: how well can we predict who wins using only what we know 15 minutes in (the point at which a team can first vote to surrender, or "FF15")?
+Later, we also ask a second question that every League player has wondered mid-game: how well can we predict who wins using only what we know 15 minutes in (the point at which a team can first vote to surrender, or "FF15")?
+
+To answer these questions, we use a dataset of roughly 10,000 professional League of Legends matches from 2026, collected by Oracle's Elixir. The dataset contains 119,316 rows. Each game has 12 rows: one for each of the 10 players, and one summary row for each of the two teams.
+
+<small>\*Unlike my pessimistic teammates, professional players don't surrender at 15 minutes; FF15 is just the motivation for our model, which predicts the match outcome from 15-minute stats.</small>
 
 The columns most relevant to our main question are:
 
@@ -46,6 +50,8 @@ Here are the first few rows of the cleaned bot-lane DataFrame (from complete gam
 
 ### Univariate Analysis
 
+#### Univariate Analysis 1: Number of 3+ Multikills per Game in Bot Laners
+
 Multikills are some of the most exciting moments in a game of League of Legends. In professional play, they are expected to be especially rare, since pro players rarely make the kind of mistakes that let one player wipe out several opponents at once.
 
 <iframe
@@ -56,6 +62,8 @@ Multikills are some of the most exciting moments in a game of League of Legends.
 ></iframe>
 
 3+ multikills are uncommon: in about 87% of bot-lane games, the player gets no 3+ multikills at all.
+
+#### Univariate Analysis 2: Most Played Bot Lane Champions
 
 How often a champion is picked reflects how strong and reliable teams consider it on the current patches. Teams tend to favor safe picks over high-risk ones, so we might expect a high-risk champion like Samira to be picked less often.
 
@@ -70,6 +78,8 @@ Ezreal is by far the most popular bot lane champion, with 2,577 games, followed 
 
 ### Bivariate Analysis
 
+#### Bivariate Analysis 1: Average 3+ Multikills per Game by Bot Lane Champion
+
 With her AOE on ult and refreshing dashes on kills, Samira's kit is designed around team fights and chaining kills together. If her design shows up in professional play, she should stand out in multikills.
 
 <iframe
@@ -80,6 +90,8 @@ With her AOE on ult and refreshing dashes on kills, Samira's kit is designed aro
 ></iframe>
 
 Samira averages 0.93 3+ multikills per game, more than double the next highest champion, Jinx (0.38). Many champions at the bottom have very few bot lane games, so their averages are not very reliable.
+
+#### Bivariate Analysis 2: Deaths per Game, Samira vs. Other Bot Laners
 
 Samira's playstyle is high-risk, high-reward: to get multikills, she has to dive into the middle of fights, which should also put her at greater risk of dying.
 

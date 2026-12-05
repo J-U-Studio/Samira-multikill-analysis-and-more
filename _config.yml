@@ -1,8 +1,6 @@
-remote_theme: mmistakes/minimal-mistakes
+remote_theme: daviddarnes/garth
 plugins:
   - jekyll-remote-theme
-  - jekyll-include-cache
-minimal_mistakes_skin: dark
 title: Samira's Multikills Analysis & Predicting Wins at 15 Minutes
 description: An analysis of professional League of Legends bot laners
 titles_from_headings:
@@ -11,5 +9,4 @@ defaults:
   - scope:
       path: ""
     values:
-      layout: single
-      classes: wide
+      layout: page
