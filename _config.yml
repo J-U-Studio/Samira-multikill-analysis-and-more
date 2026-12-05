@@ -4,7 +4,9 @@ plugins:
   - jekyll-include-cache
 minimal_mistakes_skin: dark
 title: Samira's Multikills Analysis & Predicting Wins at 15 Minutes
-description: A DSC 80 project at UC San Diego, using professional League of Legends match data from 2026.
+description: An analysis of professional League of Legends bot laners
+titles_from_headings:
+  strip_title: true
 defaults:
   - scope:
       path: ""

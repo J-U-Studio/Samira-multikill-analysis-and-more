@@ -49,7 +49,7 @@ Here are the first few rows of the cleaned bot-lane DataFrame (from complete gam
 Multikills are some of the most exciting moments in a game of League of Legends. In professional play, they are expected to be especially rare, since pro players rarely make the kind of mistakes that let one player wipe out several opponents at once.
 
 <iframe
-  src="assets/multikills-per-game.html"
+  src="asset/multikills-per-game.html"
   width="800"
   height="500"
   frameborder="0"
@@ -60,7 +60,7 @@ Multikills are some of the most exciting moments in a game of League of Legends.
 How often a champion is picked reflects how strong and reliable teams consider it on the current patches. Teams tend to favor safe picks over high-risk ones, so we might expect a high-risk champion like Samira to be picked less often.
 
 <iframe
-  src="assets/most-played.html"
+  src="asset/most-played.html"
   width="800"
   height="600"
   frameborder="0"
@@ -73,7 +73,7 @@ Ezreal is by far the most popular bot lane champion, with 2,577 games, followed 
 With her AOE on ult and refreshing dashes on kills, Samira's kit is designed around team fights and chaining kills together. If her design shows up in professional play, she should stand out in multikills.
 
 <iframe
-  src="assets/multikills-by-champion.html"
+  src="asset/multikills-by-champion.html"
   width="800"
   height="1250"
   frameborder="0"
@@ -84,7 +84,7 @@ Samira averages 0.93 3+ multikills per game, more than double the next highest c
 Samira's playstyle is high-risk, high-reward: to get multikills, she has to dive into the middle of fights, which should also put her at greater risk of dying.
 
 <iframe
-  src="assets/deaths-box.html"
+  src="asset/deaths-box.html"
   width="800"
   height="500"
   frameborder="0"
@@ -132,7 +132,7 @@ For each test, the null hypothesis is that the distribution of the column is the
 `league`: missingness depends on it. The observed TVD is 0.935, far larger than any TVD from 1,000 shuffles (p ≈ 0), so we reject the null. This matches how the data was collected: almost all missing values come from a few leagues, mainly the LPL, whose games were recorded from a different source without 15-minute snapshots.
 
 <iframe
-  src="assets/missingness-tvd.html"
+  src="asset/missingness-tvd.html"
   width="800"
   height="500"
   frameborder="0"
@@ -163,7 +163,7 @@ Why these choices:
 We excluded the 340 bot-lane games with missing multikill data (none of them Samira's), since we cannot tell whether those players had a multikill.
 
 <iframe
-  src="assets/hypothesis-test.html"
+  src="asset/hypothesis-test.html"
   width="800"
   height="500"
   frameborder="0"
@@ -233,7 +233,7 @@ We check whether our final model performs worse for bot laners on late-game scal
 We ran a permutation test on the test set, shuffling the group labels while keeping the final model's predictions fixed.
 
 <iframe
-  src="assets/fairness-test.html"
+  src="asset/fairness-test.html"
   width="800"
   height="500"
   frameborder="0"
