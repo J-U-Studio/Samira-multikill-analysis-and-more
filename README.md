@@ -1,4 +1,4 @@
-# Samira's Multikills Analysis & Predicting Wins at 15 Minutes
+# Stylish Spin-to-Win & the 15-Minute Verdict
 
 by Joyce You
 

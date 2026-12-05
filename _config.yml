@@ -1,7 +1,7 @@
 remote_theme: daviddarnes/garth
 plugins:
   - jekyll-remote-theme
-title: Samira's Multikills Analysis & Predicting Wins at 15 Minutes
+title: "Stylish Spin-to-Win & the 15-Minute Verdict"
 description: An analysis of professional League of Legends bot laners
 titles_from_headings:
   strip_title: true
